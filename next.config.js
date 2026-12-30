@@ -18,6 +18,14 @@ module.exports = {
       }
     ]
   },
+  async rewrites() {
+    return [
+      {
+        source: '/feed',
+        destination: '/feed.xml'
+      }
+    ]
+  },
   transpilePackages: ['dayjs']
   // webpack: (config, { dev, isServer }) => {
   //   // Replace React with Preact only in client production build
